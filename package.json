@@ -3,7 +3,7 @@
   "private": true,
   "version": "2.6.0",
   "type": "module",
-  "homepage": "https://github.io/umid-yeri-official",
+  "homepage": "https://cybermjd.github.io/umid-yeri/",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
