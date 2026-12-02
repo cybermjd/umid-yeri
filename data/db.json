@@ -1,0 +1,1240 @@
+{
+  "stats": {
+    "supportedTotal": "10 000",
+    "rehabilitatedCount": "3000+",
+    "yearsExperience": "30 il",
+    "partnersCount": "100+",
+    "projectsCount": "50+",
+    "currentResidents": 51,
+    "daycareChildren": 34,
+    "schoolAttendance": "100%",
+    "reintegratedFamilies": "680+"
+  },
+  "activities": [
+    {
+      "id": "act-1",
+      "icon": "shield",
+      "image": "/images/shelter-warm-hug.jpg",
+      "metric": "24/7 təhlükəsiz sığınacaq",
+      "title": {
+        "az": "Uşaqların sosial müdafiəsi",
+        "en": "Social Protection of Children",
+        "ru": "Социальная защита детей"
+      },
+      "summary": {
+        "az": "Valideyn himayəsindən məhrum olmuş, küçə həyatı və sosial təhlükə riski ilə üzləşmiş uşaqların təcili müdafiəsi, hüquqlarının bərpası və təhlükəsiz mühitlə təmin edilməsi.",
+        "en": "Urgent protection, legal advocacy, and safe residential care for children deprived of parental care or facing street-connected risks.",
+        "ru": "Экстренная защита, восстановление прав и обеспечение безопасного приюта для детей, оставшихся без попечения родителей или оказавшихся в социально опасном положении."
+      },
+      "details": {
+        "az": "1997-ci ildən etibarən dövlət qurumları və hüquq-mühafizə orqanları ilə əlaqəli şəkildə çətin həyat şəraitində olan uşaqların aşkarlanması, sənədləşdirilməsi (doğum haqqında şəhadətnamə və şəxsiyyət vəsiqəsinin alınması), 53 yerlik müasir Binə sığınacaq kompleksində tam təhlükəsiz yerləşdirilməsi həyata keçirilir.",
+        "en": "Working closely with public child protection agencies since 1997, we identify vulnerable children, restore civil documentation, and provide full residential care at our modern 53-bed shelter in Bina settlement.",
+        "ru": "С 1997 года совместно с профильными государственными структурами мы выявляем детей в трудной жизненной ситуации, восстанавливаем документы и обеспечиваем проживание в современном комплексе в посёлке Бина."
+      }
+    },
+    {
+      "id": "act-2",
+      "icon": "heart",
+      "image": "/images/shelter-medical.jpg",
+      "metric": "1 400+ saat/il psixoloji seans",
+      "title": {
+        "az": "Sosial reabilitasiya və psixoloji dəstək",
+        "en": "Social Rehabilitation & Psychological Support",
+        "ru": "Социальная реабилитация и психологическая помощь"
+      },
+      "summary": {
+        "az": "Travma sonrası fərdi və qrup terapiyası, art-terapiya, loqopedik korreksiya və uşağın emosional dayanıqlığının bərpası.",
+        "en": "Post-trauma individual and group counseling, art therapy, speech correction, and emotional resilience recovery.",
+        "ru": "Индивидуальная и групповая посттравматическая терапия, арт-терапия, логопедическая коррекция и восстановление эмоционального равновесия."
+      },
+      "details": {
+        "az": "Hər bir uşaq üçün ixtisaslaşmış psixoloq və sosial işçilər tərəfindən fərdi reabilitasiya planı tərtib edilir. Qorxu, özünəqapanma və ünsiyyət çətinlikləri mərhələli terapiya seansları ilə aradan qaldırılır.",
+        "en": "Certified child psychologists design personalized rehabilitation plans for every child, addressing trauma, anxiety, and attachment challenges through evidence-based care.",
+        "ru": "Квалифицированные детские психологи разрабатывают индивидуальный план реабилитации для каждого ребёнка, помогая преодолеть тревожность и последствия психологических травм."
+      }
+    },
+    {
+      "id": "act-3",
+      "icon": "book",
+      "image": "/images/shelter-classroom.jpg",
+      "metric": "100% məktəbə cəlb olunma",
+      "title": {
+        "az": "Təhsil və fərdi inkişaf",
+        "en": "Education & Personal Development",
+        "ru": "Образование и личностное развитие"
+      },
+      "summary": {
+        "az": "Təhsildən kənarda qalmış uşaqların məktəbə bərpası, fərdi fənn hazırlığı, kompüter savadlılığı və xarici dil məşğələləri.",
+        "en": "School enrollment recovery, daily tutoring, digital literacy classes, and foreign language clubs.",
+        "ru": "Возвращение детей к школьному обучению, ежедневные дополнительные занятия, компьютерная грамотность и языковые кружки."
+      },
+      "details": {
+        "az": "Sığınacaqda müasir sinif və kompüter otaqları fəaliyyət göstərir. Təhsildən geri qalmış uşaqlar üçün sürətləndirilmiş fərdi proqramlar tətbiq olunur ki, onlar həmyaşıdları ilə eyni sinifdə təhsillərini davam etdirə bilsinlər.",
+        "en": "Equipped with dedicated classrooms and a computer lab, our educators deliver catch-up curricula so children seamlessly re-enter public schools alongside their peers.",
+        "ru": "В приюте оборудованы учебные классы и компьютерный кабинет. Педагоги проводят индивидуальные занятия, помогая детям догнать школьную программу."
+      }
+    },
+    {
+      "id": "act-4",
+      "icon": "users",
+      "image": "/images/friends-courtyard.jpg",
+      "metric": "İctimai həyata fəal qoşulma",
+      "title": {
+        "az": "Sosial adaptasiya və cəmiyyətə inteqrasiya",
+        "en": "Social Adaptation & Community Integration",
+        "ru": "Социальная адаптация и интеграция в общество"
+      },
+      "summary": {
+        "az": "Ünsiyyət bacarıqlarının formalaşdırılması, mədəni tədbirlərdə, düşərgələrdə və ictimai layihələrdə həmyaşıdlarla birgə iştirak.",
+        "en": "Building healthy social bonds through cultural excursions, summer camps, museum visits, and peer mentorship.",
+        "ru": "Формирование навыков общения, совместное участие со сверстниками в культурных мероприятиях, лагерях и экскурсиях."
+      },
+      "details": {
+        "az": "Məqsədimiz uşaqların qapalı müəssisə mühitində təcrid olunması deyil, cəmiyyətin bərabərhüquqlu, özünə güvənən üzvü kimi böyüməsidir.",
+        "en": "Rather than institutional isolation, we immerse children in community life—theaters, sports tournaments, public schools, and youth centers.",
+        "ru": "Наша задача — не изолировать ребёнка, а воспитать уверенного в себе человека, открытого к общению и общественной жизни."
+      }
+    },
+    {
+      "id": "act-5",
+      "icon": "home",
+      "image": "/images/shelter-children-talk.jpg",
+      "metric": "680+ ailəyə uğurlu qayıdış",
+      "title": {
+        "az": "Ailə ilə iş və reinteqrasiya",
+        "en": "Family Outreach & Reintegration",
+        "ru": "Работа с семьёй и реинтеграция"
+      },
+      "summary": {
+        "az": "Bioloji ailələrlə sosial-psixoloji iş, valideyn məsuliyyətinin gücləndirilməsi və təhlükəsiz olduqda uşağın öz ailəsinə qaytarılması.",
+        "en": "Counseling biological families, strengthening parental capacity, and safely reuniting children with their families whenever possible.",
+        "ru": "Социально-психологическая работа с биологическими семьями, укрепление родительской ответственности и безопасное возвращение ребёнка в родную семью."
+      },
+      "details": {
+        "az": "Hər bir uşağın ən doğma mühiti sağlam ailədir. Sosial işçilərimiz ailələrin sosial problemlərinin həllinə dəstək verir və qayıdışdan sonrakı 12 ay ərzində mütəmadi monitorinq aparır.",
+        "en": "Every child belongs in a safe family whenever possible. Our social workers mediate family crises and conduct 12-month post-reunification home monitoring.",
+        "ru": "После возвращения ребёнка в семью наши социальные работники на протяжении 12 месяцев ведут патронажный мониторинг и поддерживают родителей."
+      }
+    },
+    {
+      "id": "act-6",
+      "icon": "sun",
+      "image": "/images/shelter-playroom.jpg",
+      "metric": "Aztəminatlı ailələrə gündəlik dəstək",
+      "title": {
+        "az": "Günərzi qayğı xidmətləri",
+        "en": "Daycare & Community Support Services",
+        "ru": "Служба дневного пребывания"
+      },
+      "summary": {
+        "az": "Çətin sosial vəziyyətdə yaşayan ailələrin uşaqları üçün gündüz qayğısı, isti qida, dərs hazırlığı və inkişafetdirici məşğələlər.",
+        "en": "Daytime care, nutritious hot meals, homework assistance, and developmental activities for children from low-income working families.",
+        "ru": "Дневной уход, горячее питание, подготовка уроков и развивающие занятия для детей из малообеспеченных и уязвимых семей."
+      },
+      "details": {
+        "az": "Günərzi mərkəz xidməti uşaqların ailədən ayrılmasının qarşısını alır: valideynlər işləyərkən uşaqlar nəzarətsiz qalmır, təhlükəsiz və qayğıkeş mühitdə gününü keçirir.",
+        "en": "Daycare prevents family separation—allowing single and low-income parents to work while their children learn, eat well, and thrive safely.",
+        "ru": "Центр дневного пребывания предотвращает разлучение семьи: пока родители работают, дети находятся в безопасности, питаются и учатся."
+      }
+    },
+    {
+      "id": "act-7",
+      "icon": "palette",
+      "image": "/images/shelter-workshop.jpg",
+      "metric": "Xalçaçılıq, keramika, rəsm və idman",
+      "title": {
+        "az": "Yaradıcılıq və idman",
+        "en": "Creative Arts, Crafts & Sports",
+        "ru": "Творчество, ремёсла и спорт"
+      },
+      "summary": {
+        "az": "Milli xalçaçılıq, saxsı-keramika, rəsm, musiqi dərnəkləri və idman məşqləri vasitəsilə uşaqların istedadının üzə çıxarılması.",
+        "en": "Discovering talents through Azerbaijani carpet weaving, pottery, fine arts, music ensembles, and athletics.",
+        "ru": "Раскрытие талантов детей в мастерских национального ковроткачества, керамики, живописи, музыки и спортивных секциях."
+      },
+      "details": {
+        "az": "Sığınacağın emalatxanalarında uşaqlar həm yaradıcı terapiya keçir, həm də milli sənətkarlıq sirlərini öyrənirlər. Onların əl işləri yerli və beynəlxalq sərgilərdə nümayiş olunur.",
+        "en": "In our on-site workshops, children weave traditional carpets, shape ceramics, and paint—exhibiting their creations across Baku and international charity fairs.",
+        "ru": "В мастерских приюта дети осваивают ковроткачество, гончарное дело и живопись, а их работы представляются на благотворительных выставках."
+      }
+    },
+    {
+      "id": "act-8",
+      "icon": "compass",
+      "image": "/images/shelter-computer.jpg",
+      "metric": "Peşə yönümü və məzun mentorluğu",
+      "title": {
+        "az": "Müstəqil həyata hazırlıq",
+        "en": "Preparation for Independent Living",
+        "ru": "Подготовка к самостоятельной жизни"
+      },
+      "summary": {
+        "az": "Yeniyetmələr üçün peşə hazırlığı, maliyyə savadlılığı, məişət bacarıqları, məşğulluğa dəstək və məzunların sosial müşayiəti.",
+        "en": "Vocational training, financial literacy, life skills, job placement partnerships, and alumni mentorship for youth aging out of care.",
+        "ru": "Профориентация, финансовая грамотность, бытовые навыки, содействие трудоустройству и сопровождение выпускников."
+      },
+      "details": {
+        "az": "15–18 yaşlı yeniyetmələr kollec, peşə məktəbləri və ali təhsil müəssisələrinə hazırlanır, \"Ümid Məzunları\" proqramı çərçivəsində ilk iş yerləri ilə təmin olunurlar.",
+        "en": "Adolescents aged 15–18 receive vocational coaching, university prep, and career placement support through our Umid Alumni network.",
+        "ru": "Подростки 15–18 лет проходят профессиональную подготовку, поступают в колледжи и вузы и получают поддержку программы «Выпускники Умид»."
+      }
+    }
+  ],
+  "developmentPath": [
+    {
+      "step": 1,
+      "title": {
+        "az": "İlkin qəbul və sosial qiymətləndirmə",
+        "en": "Initial Intake & Social Assessment",
+        "ru": "Первичный приём и социальная оценка"
+      },
+      "shortTitle": {
+        "az": "İlkin qəbul və qiymətləndirmə",
+        "en": "Intake & Assessment",
+        "ru": "Приём и оценка"
+      },
+      "duration": {
+        "az": "1–7 gün",
+        "en": "Days 1–7",
+        "ru": "1–7 дней"
+      },
+      "specialist": {
+        "az": "Sosial işçi, həkim-pediatr, hüquqşünas",
+        "en": "Social Worker, Pediatrician, Legal Specialist",
+        "ru": "Социальный работник, педиатр, юрист"
+      },
+      "description": {
+        "az": "Uşağın təhlükəsiz şəkildə qəbulu, ilkin tibbi müayinəsi, həyat şəraitinin və hüquqi statusunun öyrənilməsi, sənəd çatışmazlıqlarının qeydiyyatı və fərdi sosial dosyenin açılması.",
+        "en": "Safe welcoming of the child, comprehensive pediatric checkup, legal status review, civil identity verification, and creation of an individualized care file.",
+        "ru": "Безопасный приём ребёнка, медицинский осмотр, изучение жизненной ситуации и правового статуса, открытие индивидуального социального дела."
+      }
+    },
+    {
+      "step": 2,
+      "title": {
+        "az": "Təhlükəsizlik və gündəlik qayğı",
+        "en": "Safety, Shelter & Daily Care",
+        "ru": "Безопасность и ежедневная забота"
+      },
+      "shortTitle": {
+        "az": "Təhlükəsizlik və qayğı",
+        "en": "Safety & Daily Care",
+        "ru": "Безопасность и уход"
+      },
+      "duration": {
+        "az": "Davamlı 24/7",
+        "en": "Continuous 24/7",
+        "ru": "Постоянно 24/7"
+      },
+      "specialist": {
+        "az": "Tərbiyəçi-analar, tibb bacısı, dietoloq",
+        "en": "Caregivers, Nurse, Nutritionist",
+        "ru": "Воспитатели, медсестра, диетолог"
+      },
+      "description": {
+        "az": "İsti ailə mühitinə yaxın yataq otağı, gündə 4 dəfə sağlam qidalanma, mövsümi geyim, gigiyena və sabit gün rejimi ilə uşaqda \"mən təhlükəsizlikdəyəm\" hissinin bərpası.",
+        "en": "Warm homelike rooms, four balanced daily meals, seasonal clothing, healthcare, and a calm daily rhythm that restores the child’s sense of safety.",
+        "ru": "Уютные комнаты, четырёхразовое сбалансированное питание, сезонная одежда и заботливый распорядок дня, возвращающий чувство защищённости."
+      }
+    },
+    {
+      "step": 3,
+      "title": {
+        "az": "Psixoloji və sosial reabilitasiya",
+        "en": "Psychological & Social Rehabilitation",
+        "ru": "Психологическая и социальная реабилитация"
+      },
+      "shortTitle": {
+        "az": "Psixoloji reabilitasiya",
+        "en": "Psychological Rehab",
+        "ru": "Психореабилитация"
+      },
+      "duration": {
+        "az": "1–6 ay (fərdi planla)",
+        "en": "1–6 Months (Individualized)",
+        "ru": "1–6 месяцев"
+      },
+      "specialist": {
+        "az": "Uşaq psixoloqu, art-terapevt, loqoped",
+        "en": "Child Psychologist, Art Therapist, Speech Specialist",
+        "ru": "Детский психолог, арт-терапевт, логопед"
+      },
+      "description": {
+        "az": "Küçə və ya böhran mühitinin yaratdığı psixoloji travmaların fərdi seanslar, oyun və sənət terapiyası ilə sağaldılması, özünəinamın və sağlam ünsiyyətin bərpası.",
+        "en": "Healing trauma caused by neglect or street exposure through play therapy, art workshops, and structured emotional support.",
+        "ru": "Преодоление последствий стресса и травм с помощью индивидуальных консультаций, игротерапии и арт-терапии."
+      }
+    },
+    {
+      "step": 4,
+      "title": {
+        "az": "Təhsil və fərdi inkişaf",
+        "en": "Education & Personal Growth",
+        "ru": "Образование и индивидуальное развитие"
+      },
+      "shortTitle": {
+        "az": "Təhsil və inkişaf",
+        "en": "Education & Growth",
+        "ru": "Образование и развитие"
+      },
+      "duration": {
+        "az": "Tədris ili boyu",
+        "en": "Academic Year-Round",
+        "ru": "В течение учебного года"
+      },
+      "specialist": {
+        "az": "Pedaqoqlar, fənn müəllimləri, dərnək rəhbərləri",
+        "en": "Educators, Subject Tutors, Craft Mentors",
+        "ru": "Педагоги, преподаватели кружков"
+      },
+      "description": {
+        "az": "Ümumtəhsil məktəbinə bərpa, gündəlik dərs hazırlığı, İT və xarici dil məşğələləri, xalçaçılıq, keramika, rəsm və idman dərnəklərində fərdi bacarıqların inkişafı.",
+        "en": "Public school enrollment, daily homework mentoring, computer classes, and creative mastery in carpet weaving, ceramics, music, and sports.",
+        "ru": "Зачисление в общеобразовательную школу, помощь с уроками, компьютерные курсы, занятия ковроткачеством, керамикой и спортом."
+      }
+    },
+    {
+      "step": 5,
+      "title": {
+        "az": "Sosial adaptasiya və inteqrasiya",
+        "en": "Social Adaptation & Integration",
+        "ru": "Социальная адаптация и интеграция"
+      },
+      "shortTitle": {
+        "az": "Cəmiyyətə inteqrasiya",
+        "en": "Community Integration",
+        "ru": "Интеграция в общество"
+      },
+      "duration": {
+        "az": "Davamlı mərhələ",
+        "en": "Ongoing Stage",
+        "ru": "Постоянный этап"
+      },
+      "specialist": {
+        "az": "Sosial iş üzrə koordinator, ailə məsləhətçisi",
+        "en": "Social Work Coordinator, Family Counselor",
+        "ru": "Координатор социальной работы"
+      },
+      "description": {
+        "az": "Bioloji ailə ilə reinteqrasiya imkanlarının dəyərləndirilməsi, həmyaşıdlarla ictimai layihələrdə, mədəni tədbirlərdə və yay düşərgələrində bərabər iştirak.",
+        "en": "Family reunification assessment alongside active participation in community youth events, cultural festivals, and sports leagues.",
+        "ru": "Работа над возвращением в родную семью (при безопасных условиях), активное участие в культурных проектах и молодёжных инициативах."
+      }
+    },
+    {
+      "step": 6,
+      "title": {
+        "az": "Müstəqil həyata hazırlıq",
+        "en": "Readiness for Independent Living",
+        "ru": "Подготовка к самостоятельной жизни"
+      },
+      "shortTitle": {
+        "az": "Müstəqil həyata hazırlıq",
+        "en": "Independent Living",
+        "ru": "Самостоятельная жизнь"
+      },
+      "duration": {
+        "az": "15–18+ yaş və məzunluq sonrası",
+        "en": "Ages 15–18+ & Post-Care",
+        "ru": "15–18+ лет и постинтернат"
+      },
+      "specialist": {
+        "az": "Karyera məsləhətçisi, tərəfdaş şirkət mentorları",
+        "en": "Career Advisor, Corporate Partner Mentors",
+        "ru": "Консультант по карьере, наставники"
+      },
+      "description": {
+        "az": "Peşə seçimi, kollec və ali məktəbə qəbul, şəxsi büdcə idarəetməsi, ilk iş yeri ilə təminat və \"Ümid Məzunları\" şəbəkəsi vasitəsilə davamlı dəstək.",
+        "en": "Vocational certification, university admission, personal finance skills, job placement, and lifelong peer support via Umid Alumni.",
+        "ru": "Получение профессии, поступление в колледжи и вузы, навыки ведения бюджета, трудоустройство и поддержка клуба «Выпускники Умид»."
+      }
+    }
+  ],
+  "freeRubrics": [
+    {
+      "id": "rub-1",
+      "slug": "ana-sozu",
+      "icon": "heartHandshake",
+      "author": "Nigar Mənsimova — \"Ümid Yeri\"nin təsisçisi və sədri",
+      "readTime": "4 dəq",
+      "title": {
+        "az": "Ana sözü",
+        "en": "A Mother’s Word",
+        "ru": "Слово матери"
+      },
+      "subtitle": {
+        "az": "Yad uşaq olmur — hər bir uşaq sevgi və isti ocaq haqqı ilə doğulur",
+        "en": "There is no such thing as someone else’s child—every child deserves warmth",
+        "ru": "Чужих детей не бывает — каждый ребёнок рождается с правом на тепло и дом"
+      },
+      "content": {
+        "az": "1997-ci ilin soyuq bir axşamında Bakının küçələrində üşüyən iki uşağın əlindən tutanda tək bir arzumuz var idi: onların qorxmadan başını qoya biləcəyi isti bir ocaq yaratmaq. Aradan keçən illər ərzində minlərlə uşağın gözündəki həmin ilk qorxunun necə ümidə, təbəssümə və özünəinama çevrildiyinin şahidi olduq.\n\n\"Ümid Yeri\" sadəcə dörd divar və dam deyil. Bura ilk dəfə məktəb çantası daşıyan balacanın sevinci, xalça dəzgahında öz naxışını toxuyan yeniyetmənin qüruru, illər sonra öz ailəsi ilə qapımızı ziyarətə gələn məzunumuzun vəfasıdır. Hər bir uşağın taleyinə toxunan hər kəsə — yanımızda olan dövlətimizə, dostlarımıza və xeyirxah insanlara bir ana qəlbi ilə təşəkkür edirəm.",
+        "en": "On a cold Baku evening in 1997, when we first reached out to two children sleeping on the streets, we held one simple conviction: every child deserves a warm roof where they can sleep without fear. Nearly three decades later, we have watched thousands of children transform fear into confidence, education, and dignity.\n\n\"Umid Yeri\" is far more than walls and a roof—it is the pride of a child carrying their first schoolbag, the patience woven into a handmade carpet, and the gratitude of grown alumni returning home to visit.",
+        "ru": "Холодным бакинским вечером 1997 года, когда мы впервые протянули руку двум детям на улице, у нас была одна мечта — создать тёплый очаг, где ребёнок сможет спать без страха. За эти десятилетия тысячи детских судеб наполнились светом, знаниями и верой в себя.\n\n«Умид Йери» — это не просто стены и крыша. Это радость первого школьного портфеля, гордость за сотканный своими руками узор и благодарность наших взрослых выпускников."
+      }
+    },
+    {
+      "id": "rub-2",
+      "slug": "sosial-isci-kosesi",
+      "icon": "briefcase",
+      "author": "Aynur Həsənova — Baş sosial işçi",
+      "readTime": "5 dəq",
+      "title": {
+        "az": "Sosial işçi köşəsi",
+        "en": "Social Worker’s Corner",
+        "ru": "Уголок социального работника"
+      },
+      "subtitle": {
+        "az": "Uşağın ailədən ayrılmaması üçün erkən sosial müdaxilə niyə həlledicidir?",
+        "en": "Why early family intervention is the strongest shield for a child",
+        "ru": "Почему ранняя социальная поддержка семьи предотвращает сиротство"
+      },
+      "content": {
+        "az": "Sosial işdə ən böyük uğur uşağın sığınacağa düşməsindən əvvəl ailədəki böhranı aradan qaldırmaqdır. Çox vaxt valideynlər sevgisizlikdən deyil, hüquqi məlumatsızlıq, sənədsizlik və ya müvəqqəti işsizlik ucbatından çətin vəziyyətdə qalırlar.\n\nGünərzi qayğı xidmətimiz və ailələrlə səyyar sosial iş modelimiz məhz bu boşluğu doldurur: uşağın sənədləri qaydaya salınır, məktəbə bərpası təmin edilir, valideyn sosial dəstək proqramlarına yönləndirilir və ailə bütövlüyü qorunur.",
+        "en": "In professional social work, our greatest victory is resolving a family crisis sustainably so a child can thrive safely at home. Through civil documentation support, daycare services, and structured family monitoring, we address root causes rather than symptoms.",
+        "ru": "Главный принцип современной социальной работы — помочь семье преодолеть кризис и сохранить для ребёнка родной дом, если это безопасно для его жизни и развития."
+      }
+    },
+    {
+      "id": "rub-3",
+      "slug": "psixoloq-kosesi",
+      "icon": "brain",
+      "author": "İlahə Quliyeva — Uşaq və yeniyetmə psixoloqu",
+      "readTime": "4 dəq",
+      "title": {
+        "az": "Psixoloq köşəsi",
+        "en": "Psychologist’s Corner",
+        "ru": "Уголок психолога"
+      },
+      "subtitle": {
+        "az": "Səssiz travmalar: uşaq danışmadıqda rəsmlər və rənglər nə deyir?",
+        "en": "When words are hard: listening to children through art therapy",
+        "ru": "Когда ребёнку трудно говорить: как помогает арт-терапия"
+      },
+      "content": {
+        "az": "Çətin həyat şəraitindən çıxmış uşaq ilk günlərdə yaşadıqlarını sözlə ifadə etməkdə çətinlik çəkir. Belə məqamlarda gil, boya və kağız ən etibarlı körpüyə çevrilir. İlk həftələrdə tünd rənglərlə çəkilən qapısız evlər bir neçə aylıq qayğı və terapiyadan sonra pəncərəsindən günəş doğan, həyətində ağaclar olan işıqlı evlərlə əvəzlənir.\n\nUşağa verilən ən böyük terapiya ardıcıllıqdır: verilən sözün tutulması və onun olduğu kimi qəbul edilməsi.",
+        "en": "Children emerging from acute stress rarely articulate trauma in words right away. Clay, watercolor, and play therapy give them a safe language—turning closed, dark sketches into sunlit homes with open windows over months of steady trust.",
+        "ru": "Ребёнку, пережившему тяжёлые испытания, непросто сразу довериться словам. Глина, краски и бережная игровая терапия становятся безопасным мостом к исцелению."
+      }
+    },
+    {
+      "id": "rub-4",
+      "slug": "pedaqoq-kosesi",
+      "icon": "graduationCap",
+      "author": "Rəşad Məmmədov — Tədris proqramları koordinatoru",
+      "readTime": "4 dəq",
+      "title": {
+        "az": "Pedaqoq köşəsi",
+        "en": "Educator’s Corner",
+        "ru": "Уголок педагога"
+      },
+      "subtitle": {
+        "az": "Oxumaq həvəsini necə oyadırıq: qiymət cədvəlindən əvvəl maraq və özünəinam",
+        "en": "Sparking curiosity before grades: individualized catch-up learning",
+        "ru": "Как пробудить интерес к учёбе: вера в силы каждого ученика"
+      },
+      "content": {
+        "az": "Təhsildən müəyyən müddət kənarda qalmış 10 yaşlı uşağı birbaşa standart tapşırıqlarla yükləmək onda yalnız uğursuzluq qorxusu yaradar. Biz hər uşaqla onun güclü tərəfindən başlayırıq — kimisi riyazi məntiqdə, kimisi təsviri sənətdə, kimisi isə texnologiyada parlayır. İlk kiçik uğuru dadan uşaq artıq özü kitabxanaya tələsir.",
+        "en": "For a child who missed years of schooling, confidence comes before exams. By pairing individualized catch-up lessons with hands-on discovery, small daily wins rapidly ignite a lifelong love for learning.",
+        "ru": "Когда ребёнок возвращается к учёбе после перерыва, главное — подарить ему ощущение первого успеха и убрать страх ошибки."
+      }
+    },
+    {
+      "id": "rub-5",
+      "slug": "usaqlarin-sesi",
+      "icon": "star",
+      "author": "Sığınacaq sakinlərinin yaradıcılıq gündəliyi",
+      "readTime": "3 dəq",
+      "title": {
+        "az": "Uşaqların səsi",
+        "en": "Children’s Voice",
+        "ru": "Голос детей"
+      },
+      "subtitle": {
+        "az": "“Böyüyəndə memar olacağam ki, bütün uşaqlar üçün işıqlı evlər tikim”",
+        "en": "“When I grow up, I want to design bright homes for every child”",
+        "ru": "«Когда я вырасту, стану архитектором и построю светлые дома»"
+      },
+      "content": {
+        "az": "“Mənim 11 yaşım var. Ən sevdiyim saat dərsdən sonra keramika və rəsm otağında işlədiyimiz vaxtdır. Keçən ay düzəltdiyim gil fincan xeyriyyə sərgisində alındı və müəllimimiz dedi ki, həmin insan mənim rəsmlərimi çox bəyənib. İndi həndəsəni daha yaxşı oxuyuram, çünki böyüyəndə memar olmaq istəyirəm.” — Ömər, 5-ci sinif şagirdi.",
+        "en": "“I am 11 years old. My favorite hour is after school in the pottery and drawing studio. Last month someone bought the mug I shaped at our exhibition. Now I study geometry extra hard because I want to become an architect.” — Omar, Grade 5.",
+        "ru": "«Мне 11 лет. Больше всего я люблю часы после школы в нашей гончарной и художественной мастерской. Я учу геометрию, потому что мечтаю стать архитектором». — Омар, 5 класс."
+      }
+    },
+    {
+      "id": "rub-6",
+      "slug": "heyat-hekayeleri",
+      "icon": "sprout",
+      "author": "Real talelər (adlar uşaqların məxfiliyi üçün şərtidir)",
+      "readTime": "5 dəq",
+      "title": {
+        "az": "Həyat hekayələri",
+        "en": "Life Stories",
+        "ru": "Истории жизни"
+      },
+      "subtitle": {
+        "az": "Sığınacaq partasından universitet auditoriyasına uzanan yol",
+        "en": "From shelter desk to university lecture hall: Leyla’s journey",
+        "ru": "От парты в приюте до университетской аудитории"
+      },
+      "content": {
+        "az": "9 yaşında \"Ümid Yeri\"nə gələndə Leylanın nə doğum şəhadətnaməsi var idi, nə də bir gün belə məktəb təcrübəsi. Üç il ərzində sürətləndirilmiş hazırlıqla həmyaşıdlarına çatdı, sığınacağın rəsm və ingilis dili dərnəklərinin ən fəal üzvünə çevrildi.\n\nBu gün Leyla Pedaqoji Universitetin tələbəsidir və həftəsonları \"Ümid Yeri\"nə könüllü kimi gələrək balaca sakinlərə dərs keçir. Bir uşağa verilən dəstək bütöv bir nəslin gələcəyini dəyişir.",
+        "en": "When Leyla arrived at Umid Yeri at age nine, she had neither a birth certificate nor a single day of schooling. Within three years of dedicated tutoring and psychological care, she caught up with her peers. Today she studies education at university—and returns every weekend to tutor younger children.",
+        "ru": "Когда девятилетняя Лейла попала в «Умид Йери», у неё не было ни документов, ни школьного опыта. Сегодня она студентка педагогического университета и каждые выходные возвращается сюда уже как волонтёр-наставник."
+      }
+    },
+    {
+      "id": "rub-7",
+      "slug": "cemiyyete-aciq-soz",
+      "icon": "megaphone",
+      "author": "\"Ümid Yeri\" İctimai Şurasının müraciəti",
+      "readTime": "4 dəq",
+      "title": {
+        "az": "Cəmiyyətə açıq söz",
+        "en": "Open Word to Society",
+        "ru": "Открытое слово обществу"
+      },
+      "subtitle": {
+        "az": "Mərhəmət birgünlük hədiyyə deyil, davamlı məsuliyyət və şəffaf tərəfdaşlıqdır",
+        "en": "Compassion is not a one-day gesture—it is sustained civic partnership",
+        "ru": "Благотворительность — это не разовая акция, а системная ответственность"
+      },
+      "content": {
+        "az": "Küçədə işləyən və ya dilənçiliyə cəlb olunan uşağa nağd pul vermək onu küçə mühitinə daha möhkəm bağlayır. Həqiqi kömək uşağın təhlükəsiz mühitə, təhsilə və peşəyə yönləndirilməsidir.\n\nBiz hər bir vətəndaşı, sahibkarı və mütəxəssisi birdəfəlik aksiyalarla kifayətlənməyib, uşaqların davamlı təhsilinə, peşə hazırlığına və şəffaf sosial layihələrə dəstək olmağa dəvət edirik.",
+        "en": "Handing cash to a child on the street unintentionally reinforces street exploitation. Real help means connecting vulnerable children with safe protection, schooling, psychological recovery, and vocational skills.",
+        "ru": "Давать деньги ребёнку на улице — значит невольно удерживать его в опасной среде. Настоящая помощь — это защита, образование, профессия и системная поддержка."
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "date": "2026-11-18",
+      "category": "Tədbir",
+      "image": "/images/news-art-masterclass.jpg",
+      "featured": true,
+      "title": {
+        "az": "Uşaqlar üçün yaradıcılıq və incəsənət ustad dərsi keçirilib",
+        "en": "Creative Art & Music Masterclass Hosted for Shelter Children",
+        "ru": "Для воспитанников приюта прошёл творческий мастер-класс по искусству"
+      },
+      "excerpt": {
+        "az": "“Ümid Yeri” uşaq sığınacağının sakinləri tanınmış rəssam və musiqiçilərin iştirakı ilə təşkil olunan payız yaradıcılıq emalatxanasında öz əl işlərini təqdim ediblər.",
+        "en": "Residents of Umid Yeri joined professional artists and musicians for an inspiring autumn creative workshop and exhibition.",
+        "ru": "Воспитанники «Умид Йери» приняли участие в осенней творческой мастерской совместно с известными художниками и музыкантами."
+      },
+      "body": {
+        "az": "Uşaqların estetik dünyagörüşünün və özünüifadə bacarıqlarının inkişafı məqsədilə keçirilən tədbirdə 40-dan çox uşaq rəngkarlıq, qrafika və milli musiqi alətləri üzrə ustad dərslərində iştirak edib. Hazırlanan seçmə əl işləri sığınacağın onlayn xeyriyyə mağazası və qış sərgisi kolleksiyasına daxil edilib.",
+        "en": "Over 40 children explored watercolor, graphics, and traditional Azerbaijani musical instruments during the interactive masterclass. Selected artworks have been added to our seasonal charity exhibition.",
+        "ru": "Более 40 детей приняли участие в занятиях по живописи, графике и национальной музыке. Лучшие работы вошли в экспозицию благотворительной выставки."
+      }
+    },
+    {
+      "id": "news-2",
+      "date": "2026-10-29",
+      "category": "Əməkdaşlıq",
+      "image": "/images/shelter-workshop.jpg",
+      "featured": false,
+      "title": {
+        "az": "Xalçaçılıq və sənətkarlıq emalatxanasında yeni peşəyönümlü qrup fəaliyyətə başlayıb",
+        "en": "New Vocational Carpet-Weaving & Ceramics Cohort Launched in Bina",
+        "ru": "В мастерской ковроткачества и керамики стартовала новая учебная группа"
+      },
+      "excerpt": {
+        "az": "Yeniyetmə sakinlərimiz peşəkar sənətkarların rəhbərliyi ilə Azərbaycan xalçaçılıq məktəbinin klassik çeşnilərini və keramika sənətini öyrənirlər.",
+        "en": "Adolescent residents are learning classical Azerbaijani carpet patterns and ceramic artistry under master craftspeople.",
+        "ru": "Подростки осваивают традиционные орнаменты азербайджанского ковроткачества и гончарное ремесло под руководством мастеров."
+      },
+      "body": {
+        "az": "Heydər Əliyev Fondunun təşəbbüsü ilə inşa edilmiş Binə sığınacaq kompleksinin emalatxanasında yeniyetmələr həm sənət terapiyası keçir, həm də gələcək müstəqil həyat üçün gəlir gətirən peşə bacarıqlarına yiyələnirlər.",
+        "en": "Hosted inside our purpose-built Bina shelter studios, the program blends creative rehabilitation with practical, income-generating craftsmanship.",
+        "ru": "Программа сочетает арт-терапию с получением востребованных ремесленных навыков для будущей самостоятельной жизни."
+      }
+    },
+    {
+      "id": "news-3",
+      "date": "2026-10-05",
+      "category": "Psixoloji dəstək",
+      "image": "/images/shelter-visit-1.jpg",
+      "featured": false,
+      "title": {
+        "az": "Uşaqların psixoloji reabilitasiyası üzrə tərəfdaşlıq proqramı genişləndirilib",
+        "en": "Psychological Rehabilitation Partnership Expanded for Vulnerable Youth",
+        "ru": "Расширена партнёрская программа психологической реабилитации детей"
+      },
+      "excerpt": {
+        "az": "İxtisaslaşmış psixoloq komandası tərəfindən sığınacaq sakinləri və günərzi qayğı qrupundakı uşaqlar üçün fərdi diaqnostika mərhələsi yekunlaşıb.",
+        "en": "Specialist child psychologists completed autumn developmental diagnostics for all residential and daycare children.",
+        "ru": "Команда профильных психологов провела осеннюю диагностику и обновила индивидуальные планы поддержки воспитанников."
+      },
+      "body": {
+        "az": "Əməkdaşlıq memorandumu çərçivəsində həm uşaqlarla fərdi korreksiya işi, həm də tərbiyəçi heyət üçün travma-məlumatlı qayğı təlimləri həyata keçirilir.",
+        "en": "Under our partnership memorandum, children receive weekly one-on-one counseling while caregivers complete trauma-informed care training.",
+        "ru": "В рамках меморандума проводятся еженедельные индивидуальные занятия с детьми и тренинги для воспитателей."
+      }
+    },
+    {
+      "id": "news-4",
+      "date": "2026-09-15",
+      "category": "Təhsil",
+      "image": "/images/shelter-classroom.jpg",
+      "featured": false,
+      "title": {
+        "az": "Bilik Günü: sığınacağımızın bütün məktəbyaşlı uşaqları yeni tədris ilinə tam hazır başladı",
+        "en": "Knowledge Day: 100% of School-Age Residents Enrolled & Equipped for New Term",
+        "ru": "День знаний: все воспитанники школьного возраста приступили к новому учебному году"
+      },
+      "excerpt": {
+        "az": "Xeyriyyəçi dostlarımızın dəstəyi ilə 51 uşaq məktəbli forması, çanta və fərdi dərs ləvazimatları ilə təmin olunub.",
+        "en": "With support from donors and partners, all 51 residential children started school with new uniforms, backpacks, and textbooks.",
+        "ru": "При поддержке благотворителей все воспитанники обеспечены школьной формой, рюкзаками и учебными принадлежностями."
+      },
+      "body": {
+        "az": "Bu tədris ilində 4 məzunumuz isə kollec və ali təhsil müəssisələrinə qəbul olaraq tələbə adını qazanıb. Onların təhsil və mentorluq dəstəyi \"Ümid Məzunları\" proqramı çərçivəsində davam etdirilir.",
+        "en": "Four of our graduating youth also entered colleges and universities this autumn, supported by our Umid Alumni scholarship and mentoring fund.",
+        "ru": "Четверо наших выпускников в этом году стали студентами колледжей и вузов и продолжают получать поддержку программы «Выпускники Умид»."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "status": "ongoing",
+      "date": "2026",
+      "beneficiaries": "120+ uşaq",
+      "image": "/images/project-green-future.jpg",
+      "title": {
+        "az": "Yaşıl gələcək üçün — Eko-tərbiyə və bağçılıq layihəsi",
+        "en": "For a Green Future — Eco-Education & Shelter Garden Project",
+        "ru": "За зелёное будущее — проект эко-воспитания и садоводства"
+      },
+      "summary": {
+        "az": "Sığınacağın həyətyanı sahəsində uşaqların iştirakı ilə meyvə və dekorativ ağacların əkilməsi, ekoloji düşüncə və təbiətə qayğı vərdişlərinin formalaşdırılması.",
+        "en": "Hands-on tree planting, organic gardening, and environmental stewardship workshops in the Bina shelter courtyard.",
+        "ru": "Посадка деревьев, уход за садом приюта и формирование экологической культуры у детей через живое общение с природой."
+      },
+      "results": {
+        "az": "Binə sığınacağının həyətində 250-dən çox ağac və kol əkilib, hər uşağın öz qulluq etdiyi yaşıllıq güşəsi yaradılıb.",
+        "en": "Over 250 fruit and shade trees planted in the shelter garden, giving children therapeutic outdoor responsibility.",
+        "ru": "Высажено более 250 плодовых и декоративных деревьев, создан учебный эко-уголок."
+      }
+    },
+    {
+      "id": "proj-2",
+      "status": "ongoing",
+      "date": "2025–2026",
+      "beneficiaries": "65 yeniyetmə",
+      "image": "/images/shelter-exhibition.jpg",
+      "title": {
+        "az": "Sənətkar əllər — Milli xalçaçılıq və keramika emalatxanası",
+        "en": "Skilled Hands — Traditional Carpet & Ceramics Social Enterprise",
+        "ru": "Мастерские надежды — национальное ковроткачество и керамика"
+      },
+      "summary": {
+        "az": "Yeniyetmələrin yaradıcılıq potensialının inkişafı və hazırlanan əl işlərinin onlayn xeyriyyə mağazası vasitəsilə cəmiyyətə təqdim olunması.",
+        "en": "Training youth in traditional Azerbaijani crafts while channeling proceeds from handmade works directly into child development.",
+        "ru": "Обучение подростков традиционным ремёслам и презентация их авторских изделий в благотворительном онлайн-магазине."
+      },
+      "results": {
+        "az": "İldə 300-dən çox əl işi hazırlanır; satışdan əldə olunan vəsait 100% emalatxana materiallarına və uşaqların fərdi inkişaf fonduna yönəldilir.",
+        "en": "Over 300 handcrafted pieces created annually; 100% of proceeds reinvest into art supplies and youth stipends.",
+        "ru": "Ежегодно создаётся свыше 300 авторских работ; 100% средств направляется на развитие детей."
+      }
+    },
+    {
+      "id": "proj-3",
+      "status": "completed",
+      "date": "2024–2025",
+      "beneficiaries": "85 uşaq",
+      "image": "/images/shelter-computer.jpg",
+      "title": {
+        "az": "Rəqəmsal qapı — Kompüter savadlılığı və proqramlaşdırmaya giriş",
+        "en": "Digital Doorway — Computer Literacy & Coding Foundations",
+        "ru": "Цифровая дверь — компьютерная грамотность и основы ИТ"
+      },
+      "summary": {
+        "az": "Korporativ tərəfdaşların dəstəyi ilə yenilənmiş kompüter sinfində ofis proqramları, qrafik dizayn və alqoritmik düşüncə dərsləri.",
+        "en": "Equipping shelter youth with essential office software, graphic design, and foundational coding skills.",
+        "ru": "Обучение воспитанников работе с офисными программами, графическим дизайном и основам программирования."
+      },
+      "results": {
+        "az": "85 uşaq sertifikatlaşdırılmış təlimi uğurla başa vurub, 12 yeniyetmə İT yönümlü kollec ixtisaslarını seçib.",
+        "en": "85 children completed certified digital courses; 12 teenagers pursued IT studies at vocational colleges.",
+        "ru": "85 воспитанников успешно окончили курс, 12 подростков выбрали ИТ-специальности в колледжах."
+      }
+    },
+    {
+      "id": "proj-4",
+      "status": "future",
+      "badge": "Ümid Media",
+      "date": "2026–2027",
+      "beneficiaries": "Bütün sığınacaq və məktəblilər",
+      "image": "/images/media-documentary.jpg",
+      "title": {
+        "az": "“Ümid Media” — Uşaq radiosu, podkast və yaradıcılıq studiyası",
+        "en": "“Umid Media” — Children’s Radio, Podcast & Storytelling Studio",
+        "ru": "«Умид Медиа» — детское радио, видеостудия и творческая платформа"
+      },
+      "summary": {
+        "az": "Uşaqların öz səsi ilə hazırladığı radio verilişləri, qonaqlarla müsahibələr, nağıl səsləndirmələri və video-reportajlar platforması.",
+        "en": "A dedicated youth media studio empowering children to host radio shows, record interviews, and share creative stories.",
+        "ru": "Медиаплатформа, где дети сами ведут радиоэфиры, записывают интервью, сказки и видеосюжеты."
+      },
+      "results": {
+        "az": "Səs-yazma avadanlığı quraşdırılıb, ilk pilot uşaq podkast buraxılışları hazırlanma mərhələsindədir.",
+        "en": "Audio studio equipped; pilot episodes of Children’s Radio are now in production.",
+        "ru": "Студия оснащена звуковым оборудованием, готовятся первые пилотные выпуски детского радио."
+      }
+    },
+    {
+      "id": "proj-5",
+      "status": "future",
+      "badge": "Ümid Məzunları",
+      "date": "2026–2028",
+      "beneficiaries": "150+ məzun gənc",
+      "image": "/images/shelter-visit-2.jpg",
+      "title": {
+        "az": "“Ümid Məzunları” — Müstəqil həyat və məşğulluğa dəstək şəbəkəsi",
+        "en": "“Umid Alumni” — Youth Career, Housing & Mentorship Network",
+        "ru": "«Выпускники Умид» — программа социальной интеграции и трудоустройства молодёжи"
+      },
+      "summary": {
+        "az": "18 yaşı tamam olub sığınacaqdan ayrılan gənclərin tək qalmaması üçün hüquqi məsləhət, təcrübə proqramları, işlə təminat və mentorluq dəstəyi.",
+        "en": "Ensuring young adults leaving care transition smoothly into jobs, higher education, and stable community life.",
+        "ru": "Сопровождение молодых людей после выпуска из приюта: стажировки, трудоустройство, юридическая и наставническая поддержка."
+      },
+      "results": {
+        "az": "24 tərəfdaş şirkətlə gənclərin ödənişli təcrübə və işə qəbul kvotası üzrə razılaşma əldə olunub.",
+        "en": "24 partner companies committed to paid internships and entry-level career pathways for Umid Alumni.",
+        "ru": "Достигнуты соглашения с 24 компаниями о стажировках и трудоустройстве выпускников."
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "price": 45,
+      "stock": 12,
+      "maker": "Xalçaçılıq dərnəyi (14–16 yaş qrupu)",
+      "category": "Əl işi xalça",
+      "image": "/images/shop-mini-carpet.jpg",
+      "title": {
+        "az": "Miniatür Azərbaycan xalça suveniri (əl işi)",
+        "en": "Handwoven Miniature Azerbaijani Carpet Souvenir",
+        "ru": "Миниатюрный ковёр ручной работы (сувенир)"
+      },
+      "description": {
+        "az": "Sığınacağın xalçaçılıq emalatxanasında təbii yun iplərlə toxunmuş milli naxışlı masaüstü və divar suveniri (22×32 sm).",
+        "en": "Woven with natural wool threads in our Bina shelter studio featuring classic Absheron-Shirvan motifs (22×32 cm).",
+        "ru": "Соткан вручную натуральными шерстяными нитями в мастерской приюта по мотивам национальных орнаментов (22×32 см)."
+      }
+    },
+    {
+      "id": "prod-2",
+      "price": 22,
+      "stock": 18,
+      "maker": "Keramika emalatxanası",
+      "category": "Keramika",
+      "image": "/images/shop-ceramic-mug.jpg",
+      "title": {
+        "az": "Əl işi saxsı çay fincanı — “İsti Ocaq” seriyası",
+        "en": "Handcrafted Ceramic Tea Mug — “Warm Hearth” Edition",
+        "ru": "Керамическая чашка ручной работы «Тёплый очаг»"
+      },
+      "description": {
+        "az": "Təbii gildən çarx üzərində formalaşdırılmış və qida üçün təhlükəsiz şirlə bişirilmiş unikal əl işi keramika fincan.",
+        "en": "Wheel-thrown natural clay mug finished with food-safe glaze in our creative pottery workshop.",
+        "ru": "Уникальная глиняная чашка ручной формовки с безопасной пищевой глазурью."
+      }
+    },
+    {
+      "id": "prod-3",
+      "price": 28,
+      "stock": 9,
+      "maker": "Toxuculuq dərnəyi",
+      "category": "Oyuncaq",
+      "image": "/images/shop-crochet-bunny.jpg",
+      "title": {
+        "az": "Amigurumi toxuma dovşan oyuncaq (hipoallergen pambıq)",
+        "en": "Handmade Crochet Bunny Toy (Hypoallergenic Cotton)",
+        "ru": "Вязаная игрушка-зайчик ручной работы (хлопок)"
+      },
+      "description": {
+        "az": "100% yumşaq pambıq sapdan səbirlə toxunmuş, uşaqlar üçün tam təhlükəsiz hədiyyəlik əl işi oyuncaq.",
+        "en": "Lovingly crocheted with 100% soft hypoallergenic cotton yarn—an ideal meaningful gift.",
+        "ru": "Связана вручную из мягкой 100% хлопковой пряжи — тёплый и добрый подарок."
+      }
+    },
+    {
+      "id": "prod-4",
+      "price": 35,
+      "stock": 6,
+      "maker": "Rəsm studiyası (11 yaş, orijinal akvarel)",
+      "category": "Rəsm əsəri",
+      "image": "/images/shop-watercolor-art.jpg",
+      "title": {
+        "az": "“Ümidli Ev” sulu boya rəsm əsəri (çərçivəli, A4)",
+        "en": "“House of Hope” Framed Watercolor Painting (A4)",
+        "ru": "Акварельная работа «Дом надежды» в рамке (A4)"
+      },
+      "description": {
+        "az": "Rəsm dərnəyimizin istedadlı şagirdləri tərəfindən akvarel kağız üzərində işlənmiş, ağac çərçivəli və müəllif imzalı əsər.",
+        "en": "Original signed watercolor artwork on cotton paper in a minimalist wooden frame.",
+        "ru": "Авторская акварельная работа на плотной бумаге в деревянной рамке с сертификатом благодарности."
+      }
+    },
+    {
+      "id": "prod-5",
+      "price": 18,
+      "stock": 35,
+      "maker": "\"Ümid Yeri\" Xeyriyyə Kolleksiyası",
+      "category": "Xeyriyyə məhsulu",
+      "image": "/images/shop-eco-bag.jpg",
+      "title": {
+        "az": "“Ümid Yeri” rəsmi pambıq eko-çantası",
+        "en": "Official “Umid Yeri” Organic Cotton Tote Bag",
+        "ru": "Официальная хлопковая эко-сумка «Умид Йери»"
+      },
+      "description": {
+        "az": "Qalın təbii kətan-pambıq parçadan hazırlanmış, üzərində rəsmi “Ümid Yeri” loqosu olan gündəlik eko-çanta.",
+        "en": "Durable heavyweight natural canvas tote featuring the official Umid Yeri emblem.",
+        "ru": "Прочная эко-сумка из плотного натурального хлопка с официальным логотипом общества."
+      }
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-monthly-oct-2026",
+      "type": "monthly",
+      "year": "Oktyabr 2026",
+      "pages": "2 səhifə • PDF",
+      "fileUrl": "/reports/Umid_Yeri_Ayliq_Seffafliq_Hesabati_Oktyabr_2026.pdf",
+      "totalIncome": "20 160 ₼",
+      "title": {
+        "az": "Aylıq Şəffaflıq Hesabatı — Oktyabr 2026 (İanə və mağaza uçotu)",
+        "en": "Monthly Transparency Report — October 2026 (Donations & Shop Ledger)",
+        "ru": "Ежемесячный отчёт прозрачности — Октябрь 2026 (Пожертвования и магазин)"
+      },
+      "summary": {
+        "az": "Ay ərzində daxil olmuş onlayn kart ianələri, dəstək kartı ödənişləri, xeyriyyə mağazası satışları və vəsaitlərin təyinatı üzrə xərclənmə cədvəli.",
+        "en": "Detailed monthly breakdown of online donations, charity shop orders, resident care indicators, and program expenditures.",
+        "ru": "Подробный ежемесячный учёт онлайн-пожертвований, продаж благотворительного магазина и целевого расходования средств."
+      }
+    },
+    {
+      "id": "rep-annual-2025",
+      "type": "annual",
+      "year": "2025",
+      "pages": "Tam icmal • PDF",
+      "fileUrl": "/reports/Umid_Yeri_Illik_Hesabat_2025.pdf",
+      "totalIncome": "296 050 ₼",
+      "title": {
+        "az": "2025-ci il üzrə İllik Fəaliyyət və Maliyyə Hesabatı",
+        "en": "2025 Annual Activity & Audited Financial Report",
+        "ru": "Годовой содержательный и финансовый отчёт за 2025 год"
+      },
+      "summary": {
+        "az": "148 uşağın sosial müdafiəsi, 41 ailə reinteqrasiyası, illik ianə və qrant büdcəsinin istiqamətlər üzrə şəffaf bölgüsü.",
+        "en": "Comprehensive annual review covering 148 children in care, 41 family reunifications, and transparent financial accounting.",
+        "ru": "Итоги работы за год: социальная защита 148 детей, возвращение в семьи 41 ребёнка и полный финансовый отчёт."
+      }
+    },
+    {
+      "id": "rep-annual-2024",
+      "type": "annual",
+      "year": "2024",
+      "pages": "Tam icmal • PDF",
+      "fileUrl": "/reports/Umid_Yeri_Illik_Hesabat_2024.pdf",
+      "totalIncome": "261 800 ₼",
+      "title": {
+        "az": "2024-cü il üzrə İllik Fəaliyyət və Maliyyə Hesabatı",
+        "en": "2024 Annual Activity & Financial Report",
+        "ru": "Годовой отчёт о деятельности и финансах за 2024 год"
+      },
+      "summary": {
+        "az": "Sosial reabilitasiya saatları, təhsil nəticələri, emalatxana sərgiləri və müstəqil maliyyə yoxlaması nəticələri.",
+        "en": "Rehabilitation hours, educational outcomes, craft exhibitions, and audited expenditure summary.",
+        "ru": "Показатели психологической реабилитации, школьной успеваемости и проверенный финансовый баланс."
+      }
+    },
+    {
+      "id": "rep-charter",
+      "type": "legal",
+      "year": "Rəsmi sənəd",
+      "pages": "Hüquqi xülasə • PDF",
+      "fileUrl": "/reports/Umid_Yeri_Huquqi_Melumat_ve_Nizamname_Xulasesi.pdf",
+      "totalIncome": "QHT Reyestri",
+      "title": {
+        "az": "Hüquqi Məlumatlar və Nizamnamə Xülasəsi (1997-dən)",
+        "en": "Legal Registration Details & Organizational Charter Summary",
+        "ru": "Юридические реквизиты и выписка из Устава (с 1997 г.)"
+      },
+      "summary": {
+        "az": "“Ümid Yeri” Xeyriyyə Cəmiyyəti İctimai Birliyinin dövlət qeydiyyatı, idarəetmə orqanları və şəffaflıq öhdəlikləri.",
+        "en": "Official registration data, governance charter, and donor accountability standards of Umid Yeri Public Union.",
+        "ru": "Сведения о государственной регистрации, органах управления и стандартах открытости общественного объединения."
+      }
+    }
+  ],
+  "partners": [
+    {
+      "id": "part-1",
+      "name": "Heydər Əliyev Fondu",
+      "shortCode": "HƏF",
+      "category": "foundation",
+      "role": {
+        "az": "Binə qəsəbəsində 53 yerlik müasir sığınacaq kompleksinin inşası, emalatxana və tədris infrastrukturunun yaradılması.",
+        "en": "Construction and full equipping of the modern two-story 53-bed shelter complex in Bina settlement.",
+        "ru": "Строительство и оснащение современного двухэтажного комплекса приюта на 53 места в посёлке Бина."
+      }
+    },
+    {
+      "id": "part-2",
+      "name": "ƏƏSMN tabeliyində Sosial Xidmətlər Agentliyi",
+      "shortCode": "SXA",
+      "category": "government",
+      "role": {
+        "az": "Çətin həyat şəraitində olan uşaqların sosial müdafiəsi, yönləndirilməsi və ailə reinteqrasiyası üzrə dövlət əməkdaşlığı.",
+        "en": "State coordination on child protection referrals, social service standards, and family reintegration.",
+        "ru": "Государственное взаимодействие по вопросам социальной защиты детей и семейной реинтеграции."
+      }
+    },
+    {
+      "id": "part-3",
+      "name": "Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi",
+      "shortCode": "AQUPDK",
+      "category": "government",
+      "role": {
+        "az": "Uşaq hüquqlarının müdafiəsi, maarifləndirmə tədbirləri və ailə institutunun dəstəklənməsi layihələri.",
+        "en": "Child rights policy initiatives, awareness campaigns, and family counseling programs.",
+        "ru": "Защита прав ребёнка, просветительские программы и поддержка института семьи."
+      }
+    },
+    {
+      "id": "part-4",
+      "name": "UNICEF Azərbaycan",
+      "shortCode": "UNICEF",
+      "category": "international",
+      "role": {
+        "az": "1997-ci ildən küçə həyatına məruz qalmış uşaqlarla sosial iş metodologiyası və beynəlxalq standartların tətbiqi.",
+        "en": "Methodological partnership on child-centered social work and street-connected child protection standards.",
+        "ru": "Методологическое партнёрство и внедрение международных стандартов социальной работы с детьми."
+      }
+    },
+    {
+      "id": "part-5",
+      "name": "Azercell Telekom MMC",
+      "shortCode": "AZERCELL",
+      "category": "corporate",
+      "role": {
+        "az": "Yarandığı ilk illərdən etibarən uşaqların sosial reabilitasiyası, tibbi müayinəsi və rəqəmsal təhsil layihələrinə dəstək.",
+        "en": "Long-standing corporate patron supporting rehabilitation, mobile health clinics, and digital literacy.",
+        "ru": "Многолетний корпоративный партнёр программ реабилитации, медицины и цифрового образования."
+      }
+    },
+    {
+      "id": "part-6",
+      "name": "ABB (Azərbaycan Beynəlxalq Bankı)",
+      "shortCode": "ABB",
+      "category": "corporate",
+      "role": {
+        "az": "Rəqəmsal ianə ödəniş həlləri (ABB Link / mobil tətbiq üzərindən xeyriyyə köçürmələri) və KSM təşəbbüsləri.",
+        "en": "Seamless digital donation infrastructure and corporate social responsibility initiatives.",
+        "ru": "Цифровая платёжная инфраструктура для благотворительных взносов и КСО-проекты."
+      }
+    },
+    {
+      "id": "part-7",
+      "name": "Kapital Bank",
+      "shortCode": "KAPİTAL",
+      "category": "corporate",
+      "role": {
+        "az": "Onlayn ianə inteqrasiyası, məktəbə hazırlıq aksiyaları və uşaqlar üçün maliyyə savadlılığı təlimləri.",
+        "en": "Online payment gateway support, back-to-school drives, and youth financial literacy workshops.",
+        "ru": "Поддержка онлайн-платежей, школьных акций и уроков финансовой грамотности для подростков."
+      }
+    },
+    {
+      "id": "part-8",
+      "name": "Bakı Psixologiya Mərkəzi & QHT Tərəfdaşları",
+      "shortCode": "BPM · QHT",
+      "category": "ngo",
+      "role": {
+        "az": "Birgə əməkdaşlıq memorandumu çərçivəsində uşaqların psixoloji diaqnostikası, loqopedik və terapevtik dəstək.",
+        "en": "Pro-bono clinical child psychology diagnostics, speech therapy, and caregiver supervision.",
+        "ru": "Психологическая диагностика, логопедическая помощь и супервизия специалистов в рамках меморандума."
+      }
+    }
+  ],
+  "mediaGallery": [
+    {
+      "id": "gal-1",
+      "image": "/images/shelter-workshop.jpg",
+      "caption": {
+        "az": "Binə sığınacağının xalçaçılıq və tətbiqi sənət emalatxanası",
+        "en": "Carpet weaving and applied arts studio at Bina shelter",
+        "ru": "Мастерская ковроткачества и прикладного искусства в посёлке Бина"
+      }
+    },
+    {
+      "id": "gal-2",
+      "image": "/images/shelter-playroom.jpg",
+      "caption": {
+        "az": "Kiçikyaşlı uşaqlar üçün işıqlı oyun və istirahət otağı",
+        "en": "Bright playroom and early childhood recreation hall",
+        "ru": "Светлая игровая комната для младших воспитанников"
+      }
+    },
+    {
+      "id": "gal-3",
+      "image": "/images/shelter-classroom.jpg",
+      "caption": {
+        "az": "Fərdi dərs hazırlığı və tədris sinfi",
+        "en": "Dedicated classroom for daily tutoring and school prep",
+        "ru": "Учебный класс для подготовки уроков и индивидуальных занятий"
+      }
+    },
+    {
+      "id": "gal-4",
+      "image": "/images/shelter-computer.jpg",
+      "caption": {
+        "az": "Rəqəmsal bacarıqlar və kompüter otağı",
+        "en": "Computer lab for digital skills and homework research",
+        "ru": "Компьютерный класс для изучения цифровых технологий"
+      }
+    },
+    {
+      "id": "gal-5",
+      "image": "/images/shelter-canteen.jpg",
+      "caption": {
+        "az": "Gündə 4 dəfə sağlam qidalanma təmin edilən yeməkxana",
+        "en": "Sunny dining room serving four nutritious daily meals",
+        "ru": "Уютная столовая со сбалансированным четырёхразовым питанием"
+      }
+    },
+    {
+      "id": "gal-6",
+      "image": "/images/shelter-exhibition.jpg",
+      "caption": {
+        "az": "Uşaqların rəsm və əl işlərindən ibarət sərgi guşəsi",
+        "en": "Exhibition hall showcasing children’s paintings and crafts",
+        "ru": "Выставочный зал с картинами и поделками воспитанников"
+      }
+    }
+  ],
+  "mediaVideos": [
+    {
+      "id": "vid-1",
+      "duration": "06:42",
+      "date": "2026",
+      "thumbnail": "/images/media-documentary.jpg",
+      "title": {
+        "az": "“Ümid Yeri” haqqında sənədli təqdimat filmi: 1997-dən bu günə",
+        "en": "Documentary Feature: “Umid Yeri” — A Door to Every Child’s Future",
+        "ru": "Документальный фильм об «Умид Йери»: история с 1997 года до наших дней"
+      },
+      "summary": {
+        "az": "Təşkilatın yaranma tarixi, Binə qəsəbəsindəki müasir sığınacaq həyatı, emalatxanalar və məzunların uğur hekayələri.",
+        "en": "Explore three decades of child protection, our Bina workshops, and inspiring stories of graduates.",
+        "ru": "Три десятилетия помощи детям, будни приюта в Бина, ремесленные мастерские и истории выпускников."
+      }
+    },
+    {
+      "id": "vid-2",
+      "duration": "04:15",
+      "date": "2026",
+      "thumbnail": "/images/shelter-workshop.jpg",
+      "title": {
+        "az": "Kiçik barmaqların böyük sənəti — Xalçaçılıq və keramika dərnəyindən reportaj",
+        "en": "Inside the Workshop — How Art & Carpet Weaving Heal Trauma",
+        "ru": "Репортаж из мастерской: как творчество помогает детям поверить в себя"
+      },
+      "summary": {
+        "az": "Uşaqların öz əlləri ilə hazırladıqları xalça və saxsı məmulatlarının yaranma prosesi.",
+        "en": "Behind the scenes with young weavers and potters creating art for our charity shop.",
+        "ru": "Как создаются миниатюрные ковры и керамика руками наших воспитанников."
+      }
+    },
+    {
+      "id": "vid-3",
+      "duration": "03:50",
+      "date": "2025",
+      "thumbnail": "/images/news-art-masterclass.jpg",
+      "title": {
+        "az": "Müsahibə: Sədr Nigar Mənsimova uşaqların sosial reabilitasiya modeli barədə",
+        "en": "Interview with Chairperson Nigar Mansimova on Our 6-Stage Care Model",
+        "ru": "Интервью с председателем Нигяр Мансимовой о модели реабилитации детей"
+      },
+      "summary": {
+        "az": "İlkin qəbuldan müstəqil həyata qədər uşağın keçdiyi 6 mərhələli inkişaf yolu haqqında geniş müsahibə.",
+        "en": "An in-depth conversation on family reintegration, public trust, and monthly financial transparency.",
+        "ru": "Беседа о воссоединении семей, общественном доверии и прозрачности благотворительности."
+      }
+    }
+  ],
+  "pressMentions": [
+    {
+      "id": "press-1",
+      "outlet": "AZƏRTAC / Report.az",
+      "date": "Binə qəsəbəsi açılış xronikası",
+      "title": {
+        "az": "Heydər Əliyev Fondunun təşəbbüsü ilə inşa olunan “Ümid Yeri” uşaq sığınacağının yeni binası istifadəyə verilib",
+        "en": "New 53-Seat Building of “Umid Yeri” Children’s Shelter Opened in Bina Settlement",
+        "ru": "В посёлке Бина открылось новое здание детского приюта «Умид Йери», построенное по инициативе Фонда Гейдара Алиева"
+      }
+    },
+    {
+      "id": "press-2",
+      "outlet": "APA İnformasiya Agentliyi",
+      "date": "Avqust 2025",
+      "title": {
+        "az": "“Bakı Psixologiya Mərkəzi” və “Ümid Yeri” Uşaq Sığınacağı arasında əməkdaşlıq memorandumu imzalanıb",
+        "en": "Cooperation Memorandum Signed Between Baku Psychology Center and Umid Yeri Shelter",
+        "ru": "Подписан меморандум о сотрудничестве между Бакинским психологическим центром и приютом «Умид Йери»"
+      }
+    },
+    {
+      "id": "press-3",
+      "outlet": "Yerli Media İcmalı",
+      "date": "2025–2026",
+      "title": {
+        "az": "“Ümid Yeri” uşaq sığınacağında yaradıcılıq sərgiləri və bayram görüşləri ictimaiyyətin böyük marağına səbəb olub",
+        "en": "PublicVisits and Children’s Craft Exhibitions Highlight Community Solidarity at Umid Yeri",
+        "ru": "Творческие выставки и встречи с воспитанниками «Умид Йери» в центре внимания общественности"
+      }
+    }
+  ],
+  "donations": [
+    {
+      "id": "DON-2026-9257",
+      "donorName": "Anonim Xeyriyyəçi",
+      "amount": 50,
+      "currency": "AZN",
+      "frequency": "once",
+      "purpose": "Ümumi sosial müdafiə və gündəlik qayğı",
+      "paymentMethod": "Kart **** 5464",
+      "createdAt": "2026-11-25 11:15",
+      "status": "Təsdiqləndi"
+    },
+    {
+      "id": "DON-2026-1041",
+      "donorName": "Fərid Əliyev",
+      "amount": 100,
+      "currency": "AZN",
+      "frequency": "monthly",
+      "purpose": "Təhsil və fərdi inkişaf",
+      "paymentMethod": "ABB Visa **** 4821",
+      "createdAt": "2026-11-22 14:18",
+      "status": "Təsdiqləndi"
+    },
+    {
+      "id": "DON-2026-1040",
+      "donorName": "Anonim Xeyriyyəçi",
+      "amount": 50,
+      "currency": "AZN",
+      "frequency": "once",
+      "purpose": "Ümumi qayğı və qidalanma",
+      "paymentMethod": "Kapital Mastercard **** 9104",
+      "createdAt": "2026-11-21 19:05",
+      "status": "Təsdiqləndi"
+    },
+    {
+      "id": "DON-2026-1039",
+      "donorName": "Nərgiz Məmmədli",
+      "amount": 25,
+      "currency": "AZN",
+      "frequency": "monthly",
+      "purpose": "Psixoloji reabilitasiya",
+      "paymentMethod": "Visa **** 3319",
+      "createdAt": "2026-11-20 11:42",
+      "status": "Təsdiqləndi"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-2026-308",
+      "customerName": "Günay Кərimova",
+      "phone": "+994 50 412 88 19",
+      "address": "Bakı şəh., Nəsimi r., 28 May küç.",
+      "items": [
+        {
+          "title": "Miniatür Azərbaycan xalça suveniri (əl işi)",
+          "qty": 1,
+          "price": 45
+        }
+      ],
+      "total": 45,
+      "paymentMethod": "Bank kartı (3D Secure)",
+      "createdAt": "2026-11-21 16:30",
+      "status": "Çatdırıldı"
+    },
+    {
+      "id": "ORD-2026-309",
+      "customerName": "Orxan Babayev",
+      "phone": "+994 55 710 24 90",
+      "address": "Bakı şəh., Xətai r., Ağ Şəhər",
+      "items": [
+        {
+          "title": "“Ümid Yeri” rəsmi pambıq eko-çantası",
+          "qty": 2,
+          "price": 18
+        },
+        {
+          "title": "Əl işi saxsı çay fincanı — “İsti Ocaq” seriyası",
+          "qty": 1,
+          "price": 22
+        }
+      ],
+      "total": 58,
+      "paymentMethod": "Bank kartı (3D Secure)",
+      "createdAt": "2026-11-23 12:10",
+      "status": "Hazırlanır"
+    }
+  ],
+  "applications": [
+    {
+      "id": "APP-2026-01",
+      "type": "friend-card",
+      "fullName": "Kamran Rzayev",
+      "email": "k.rzayev@mail.az",
+      "phone": "+994 50 555 19 90",
+      "cardNumber": "UY-2026-4819",
+      "tier": "Aylıq 25 ₼ Dost Dəstəyi",
+      "message": "Uşaqların təhsil fonduna hər ay dəstək olmaq istəyirəm.",
+      "createdAt": "2026-11-19 10:25",
+      "status": "Təsdiqləndi"
+    },
+    {
+      "id": "APP-2026-02",
+      "type": "volunteer",
+      "fullName": "Ləman İsmayılova",
+      "email": "leman.ism@edu.az",
+      "phone": "+994 55 604 11 23",
+      "area": "İngilis dili və rəsm məşğələləri",
+      "message": "Həftəsonları Binə sığınacağında uşaqlarla ingilis dili danışıq klubu keçə bilərəm.",
+      "createdAt": "2026-11-22 17:40",
+      "status": "Baxılır"
+    },
+    {
+      "id": "APP-2026-03",
+      "type": "partnership",
+      "fullName": "“Araz Texnologiya” MMC — KSM şöbəsi",
+      "email": "csr@araztech.az",
+      "phone": "+994 12 404 12 00",
+      "area": "Korporativ tərəfdaşlıq və İT avadanlıq dəstəyi",
+      "message": "Sığınacağın kompüter otağı üçün 8 ədəd yeni noutbuk hədiyyə etmək və məzunlara təcrübə proqramı təklif etmək istəyirik.",
+      "createdAt": "2026-11-23 09:50",
+      "status": "Yeni"
+    }
+  ],
+  "subscribers": [
+    {
+      "email": "elmira.quliyeva@gmail.com",
+      "createdAt": "2026-11-18"
+    },
+    {
+      "email": "office@bakucsr.az",
+      "createdAt": "2026-11-21"
+    }
+  ]
+}
