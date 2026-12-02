@@ -5,10 +5,10 @@
   "type": "module",
   "homepage": "https://cybermjd.github.io/umid-yeri/",
   "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
-    "dev": "vite --host 0.0.0.0 --port 5173",
-    "build": "vite build",
+    "deploy": "gh-pages -d dist",
     "preview": "vite preview --host 0.0.0.0 --port 5173",
     "start": "node server.js"
   },
